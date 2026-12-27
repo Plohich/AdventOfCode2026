@@ -11,5 +11,8 @@ class Program
             .AddJsonFile("appsettings.json", optional: true, reloadOnChange: true)
             .Build();
         string? pathToInput = configuration["InputDataDirectory"];
+        //AOC2026D1.Executor.Execute(pathToInput!);
+        //AOC2026D2.Executor.ExecuteP1(pathToInput!);
+        AOC2026D2.Executor.ExecuteP2(pathToInput!);
     }
 }
